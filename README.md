@@ -4,7 +4,7 @@
 
 **Energy 24/7** is a Flask web app that brings fuel station operations into one dashboard. Customers can check live prices and stock, while admins and staff manage inventory, record sales, and print invoices.
 
-`Python` · `Flask` · `Jinja2` · `HTML5` · `CSS3`
+`Python` · `Flask` · `HTML5` · `CSS3`
 
 ---
 
@@ -54,7 +54,7 @@ flowchart LR
 | Layer | Technology |
 |---|---|
 | Backend | Python, Flask |
-| Templates | HTML5, Jinja2 |
+| Templates | HTML5 |
 | Styling | Custom CSS, Poppins and Inter |
 | Database | Add your database engine here |
 
@@ -159,7 +159,7 @@ Open **http://127.0.0.1:5000** in your browser.
 
 ## 📄 License
 
-If you choose the MIT License, add a `LICENSE` file to the repository and update this section to link to it.
+This project is licensed under the [Apache License 2.0](./LICENSE).
 
 ---
 
